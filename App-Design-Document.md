@@ -35,7 +35,7 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 
 ### Classes/Data Model
 
-View/ViewController
+**View/ViewController**
 
 * DictionaryViewController
  * searchBar
@@ -58,7 +58,7 @@ View/ViewController
  * menuButton
  * setting
 
-Function/Data Model
+**Function/Data Model**
 
 * DictionaryDataSource
  * getDefinition
@@ -89,13 +89,13 @@ Function/Data Model
 
 ## MVP Milestones
 
-Week One
+**Week One**
 - [x] design interface
 - [x] prototype app
 - [x] design algorithm
 - [x] get feedbacks from target audience
 
-Week Two
+**Week Two**
 - [x] set up some basic UIs
 - [x] integrate guillotine menu
 - [x] perfect guillotine menu UI
@@ -109,7 +109,7 @@ Week Two
 - [ ] put new algorithm into code
 - [ ] user testing for dictionary
 
-Week Three
+**Week Three**
 - [ ] set up flashcard views and data model
 - [ ] integrate flashcard flip animation
 - [ ] integrate flashcard tinder controls
@@ -119,8 +119,8 @@ Week Three
 - [ ] implement dateNextStudy calculation
 - [ ] user testing for flashcard
 
-Week Four
+**Week Four**
 - [ ] figure out what to do
 
-Week Five
+**Week Five**
 - [ ] figure out what to do
