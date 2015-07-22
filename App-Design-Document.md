@@ -94,6 +94,7 @@ Week One
 - [x] prototype app
 - [x] design algorithm
 - [x] get feedbacks from target audience
+
 Week Two
 - [x] set up some basic UIs
 - [x] integrate guillotine menu
@@ -107,6 +108,7 @@ Week Two
 - [ ] set up menu page segues
 - [ ] put new algorithm into code
 - [ ] user testing for dictionary
+
 Week Three
 - [ ] set up flashcard views and data model
 - [ ] integrate flashcard flip animation
@@ -116,7 +118,9 @@ Week Three
 - [ ] implement realm for user data storage
 - [ ] implement dateNextStudy calculation
 - [ ] user testing for flashcard
+
 Week Four
-- [ ] figure out what to do 
+- [ ] figure out what to do
+
 Week Five
 - [ ] figure out what to do
