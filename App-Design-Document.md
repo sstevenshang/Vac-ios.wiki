@@ -6,21 +6,117 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 
 ## Audience
 
-The target audience of Vāc is language learners who specifically struggle with memorizing vocabulary. The foreign student market is the most immediate and most sizable target market of Vāc. A typical foreign student could encounter hundreds of new words every day, but there lacks an effective way for absorbing and learning the words. Foreign students are also a relatively affluent demographic group, most of which own an iPhone. But what really distinguishes this market is the enormity of their motivation to learn English, which means they would voluntarily download and frequently use Vāc without much external incitation.
+* The target audience of Vāc is language learners who specifically struggle with memorizing vocabulary. The foreign student market is the most immediate and most sizable target market of Vāc. A typical foreign student could encounter hundreds of new words every day, but there lacks an effective way for absorbing and learning the words. Foreign students are also a relatively affluent demographic group, most of which own an iPhone. But what really distinguishes this market is the enormity of their motivation to learn English, which means they would voluntarily download and frequently use Vāc without much external incitation.
 
-The secondary market for Vāc would be domestic students learning a second language in classroom setting, but it is difficult to retain users in this group. There is also a massive hidden market: English learners in other countries. Just in China alone, there are hundreds of millions of people learning English, most of whom are considerably invested.
+* The secondary market for Vāc would be domestic students learning a second language in classroom setting, but it is difficult to retain users in this group. 
+
+* There is also a massive hidden market: English learners in other countries. Just in China alone, there are hundreds of millions of people learning English, most of whom are considerably invested.
 
 ## Experience
 
 ## Technical
+
 ### External Services
+
 * Dictionary API: HNKWordLookup CocoaPod
 * UI API: GuillotineMenu
 * UI API: DOFavoriteButton
 * UI API: MDCSwipeToChoose
+
 ### Screens
-* Introduction Page (on first-launch only)
-* Dictionary Page
-* Individual Definition Page
-* Menu Page
-* 
+
+* Introduction Page (on first-launch only) okayButton -> Dictionary Page
+* Dictionary Page -> wordCell -> Individual Definition Page | -> menuButton -> Menu Page
+* Individual Definition Page -> backButton -> Dictionary Page
+* Menu Page -> dictionaryButton -> Dictionary Page | dashboardButton -> Dashboard Page | settingButton -> Setting Page
+* Dashboard Page -> studyButton -> Flashcard Page | menuButton -> Menu Page
+* Flashcard Page -> endButton -> Dashboard Page | menuButton -> Menu Page
+* Setting Page -> menuButton -> Menu Page
+
+### Classes/Data Model
+
+View/ViewController
+
+* DictionaryViewController
+ * searchBar
+ * wordCell
+ * saveButton
+ * menuButton
+* MenuViewController
+ * dictionaryPageButton
+ * dashboardPageButton
+ * flashcardPageButton
+ * closeMenuButton
+* DashboardViewController
+ * menuButton
+ * studyButton
+ * statusView
+* FlashcardViewController
+ * menuButton
+ * flashCard
+* SettingViewController
+ * menuButton
+ * setting
+
+Function/Data Model
+
+* DictionaryDataSource
+ * getDefinition
+ * getPronunciation 
+* Word
+ * word
+ * definition
+ * pronunciation
+ * dateAdded
+ * dateLastStudied
+ * dateNextStudy
+ * intervalTillNextStudy 
+* UserData
+ * wordArray
+ * numberWordsToStudy
+ * nextStudySessionDate
+* Flashcard
+ * WordObject
+ * numberRight
+ * numberWrong
+ * level
+ * correctRatio
+* IntervalCalc
+ * easyFactor
+ * calcInterval
+* Reminder
+ * remindToStudy
+
+## MVP Milestones
+
+Week One
+- [x] design interface
+- [x] prototype app
+- [x] design algorithm
+- [x] get feedbacks from target audience
+Week Two
+- [x] set up some basic UIs
+- [x] integrate guillotine menu
+- [x] perfect guillotine menu UI
+- [x] integrate dictionary API
+- [ ] translate API's Obj-C blocks into Swift
+- [ ] implement API's getDefinition functions  
+- [ ] implement searchBar functionality
+- [ ] implement autocompletion
+- [ ] redesign algorithm to incorporate scales
+- [ ] set up menu page segues
+- [ ] put new algorithm into code
+- [ ] user testing for dictionary
+Week Three
+- [ ] set up flashcard views and data model
+- [ ] integrate flashcard flip animation
+- [ ] integrate flashcard tinder controls
+- [ ] implement flashcard algorithm
+- [ ] set up realm
+- [ ] implement realm for user data storage
+- [ ] implement dateNextStudy calculation
+- [ ] user testing for flashcard
+Week Four
+- [ ] figure out what to do 
+Week Five
+- [ ] figure out what to do
