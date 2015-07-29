@@ -100,16 +100,17 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [x] integrate guillotine menu
 - [x] perfect guillotine menu UI
 - [x] integrate dictionary API
-- [ ] translate API's Obj-C blocks into Swift
-- [ ] implement API's getDefinition functions  
-- [ ] implement searchBar functionality
-- [ ] implement autocompletion
-- [ ] redesign algorithm to incorporate scales
+**Week Three**
+- [x] implement API's getDefinition functions  
+- [x] implement searchBar functionality
+- [x] implement autocompletion
+- [x] redesign algorithm to incorporate scales
+- [x] implement individual word definition page
+- [x] set up transitions between search and definition page
 - [ ] set up menu page segues
 - [ ] put new algorithm into code
 - [ ] user testing for dictionary
-
-**Week Three**
+**Week Four**
 - [ ] set up flashcard views and data model
 - [ ] integrate flashcard flip animation
 - [ ] integrate flashcard tinder controls
@@ -118,9 +119,5 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [ ] implement realm for user data storage
 - [ ] implement dateNextStudy calculation
 - [ ] user testing for flashcard
-
-**Week Four**
-- [ ] figure out what to do
-
 **Week Five**
 - [ ] figure out what to do
