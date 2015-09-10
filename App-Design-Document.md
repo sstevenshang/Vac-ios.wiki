@@ -107,17 +107,17 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [x] redesign algorithm to incorporate scales
 - [x] implement individual word definition page
 - [x] set up transitions between search and definition page
-- [ ] set up menu page segues
-- [ ] put new algorithm into code
-- [ ] user testing for dictionary
+- [x] set up menu page segues
+- [x] put new algorithm into code
+- [x] user testing for dictionary
 **Week Four**
-- [ ] set up flashcard views and data model
-- [ ] integrate flashcard flip animation
-- [ ] integrate flashcard tinder controls
-- [ ] implement flashcard algorithm
-- [ ] set up realm
-- [ ] implement realm for user data storage
-- [ ] implement dateNextStudy calculation
-- [ ] user testing for flashcard
+- [x] set up flashcard views and data model
+- [x] integrate flashcard flip animation
+- [x] integrate flashcard tinder controls
+- [x] implement flashcard algorithm
+- [x] set up realm
+- [x] implement realm for user data storage
+- [x] implement dateNextStudy calculation
+- [x] user testing for flashcard
 **Week Five**
-- [ ] figure out what to do
+- [x] figure out what to do
