@@ -100,6 +100,7 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [x] integrate guillotine menu
 - [x] perfect guillotine menu UI
 - [x] integrate dictionary API
+
 **Week Three**
 - [x] implement API's getDefinition functions  
 - [x] implement searchBar functionality
@@ -110,6 +111,7 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [x] set up menu page segues
 - [x] put new algorithm into code
 - [x] user testing for dictionary
+
 **Week Four**
 - [x] set up flashcard views and data model
 - [x] integrate flashcard flip animation
@@ -119,5 +121,6 @@ Vāc helps language learners who struggle with building vocabulary to effortless
 - [x] implement realm for user data storage
 - [x] implement dateNextStudy calculation
 - [x] user testing for flashcard
+
 **Week Five**
 - [x] figure out what to do
